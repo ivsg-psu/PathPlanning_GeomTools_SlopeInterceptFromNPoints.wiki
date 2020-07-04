@@ -59,6 +59,8 @@ fprintf(1,'Slope is: %.2f, Intercept is: %.2f\n',slope,intercept);
 ```
 Which produces the figure result:
 
+![Example 1 figure output](https://github.com/ivsg-psu/PathPlanning_GeomTools_SlopeInterceptFromNPoints/blob/master/FIG_Basic_Example_Figure_Output.jpg)
+
 # Regression example
 If more than two points are specified, the code performs a regression fit of the points
 
