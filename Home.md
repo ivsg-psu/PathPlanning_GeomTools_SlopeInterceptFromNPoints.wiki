@@ -45,7 +45,7 @@ fprintf(1,'Slope is: %.2f, Intercept is: %.2f\n',slope,intercept);
 ```
 Which produces the expected result:
 
-![Basic console result](https://github.com/ivsg-psu/PathPlanning_GeomTools_SlopeInterceptFromNPoints/blob/master/FIG_Basic_Example_Console_Output.jpg)
+![Basic console result](https://github.com/ivsg-psu/PathPlanning_GeomTools_SlopeInterceptFromNPoints/blob/master/Figures/FIG_Basic_Example_Console_Output.jpg)
 
 # Basic example with figure
 If a figure number is passed as an argument, it produces a plot of the result with 100 equally-spaced points between the max and minimum x values.
@@ -59,7 +59,7 @@ fprintf(1,'Slope is: %.2f, Intercept is: %.2f\n',slope,intercept);
 ```
 Which produces the figure result:
 
-![Example 1 figure output](https://github.com/ivsg-psu/PathPlanning_GeomTools_SlopeInterceptFromNPoints/blob/master/FIG_Basic_Example_Figure_Output.jpg)
+![Example 1 figure output](https://github.com/ivsg-psu/PathPlanning_GeomTools_SlopeInterceptFromNPoints/blob/master/Figures/FIG_Basic_Example_Figure_Output.jpg)
 
 # Regression example
 If more than two points are specified, the code performs a regression fit of the points
@@ -83,7 +83,7 @@ fprintf(1,'Slope is: %.2f, Intercept is: %.2f\n',slope,intercept);
 
 Which produces the figure result:
 
-![Example 2 of many points](https://github.com/ivsg-psu/PathPlanning_GeomTools_SlopeInterceptFromNPoints/blob/master/FIG_Example2_ManyPoints.jpg)
+![Example 2 of many points](https://github.com/ivsg-psu/PathPlanning_GeomTools_SlopeInterceptFromNPoints/blob/master/Figures/FIG_Example2_ManyPoints.jpg)
 
 # Vertical Lines
 Vertical lines produce a singularity, so these are handled via a special case in the code.
@@ -98,7 +98,7 @@ fprintf(1,'Slope is: %.2f, Intercept is: %.2f\n',slope,intercept); 
 
 The resulting figure is also decimated inbetween the maximum and minimum y points, using 100 points
 
-![Example 3 vertical line](https://github.com/ivsg-psu/PathPlanning_GeomTools_SlopeInterceptFromNPoints/blob/master/FIG_Example3_VerticalSegment.jpg)
+![Example 3 vertical line](https://github.com/ivsg-psu/PathPlanning_GeomTools_SlopeInterceptFromNPoints/blob/master/Figures/FIG_Example3_VerticalSegment.jpg)
 
 # Code structure
 The solution in the code is set up in matrix form.
